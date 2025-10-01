@@ -1,2 +1,2 @@
 # Agrispectra
-Hyperspectral and muotispectral ai based crops monitoring system 
+Hyperspectral and multispectral ai based crops monitoring system 
